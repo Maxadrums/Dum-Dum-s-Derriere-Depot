@@ -1,0 +1,311 @@
+{
+ "key": "dumdum",
+ "size_cm": {
+  "x": [-1730, 316],
+  "y": [-861, 845],
+  "z": [-21, 1402]
+ },
+ "doors": [
+  {
+   "part": "SM_D_dumdum_door",
+   "hinge": [-20, 118, 17],
+   "open_degrees": -95,
+   "note": "left leaf of the front door, swings in"
+  },
+  {
+   "part": "SM_D_dumdum_door2",
+   "hinge": [-20, -118, 17],
+   "open_degrees": 95,
+   "note": "right leaf of the front door, swings in"
+  },
+  {
+   "part": "SM_D_dumdum_door3",
+   "hinge": [-1140, -518, 17],
+   "open_degrees": 95,
+   "note": "back door, swings in"
+  }
+ ],
+ "lights": [
+  {
+   "name": "window left",
+   "at": [-75, 305, 230],
+   "color": [1, 0.8, 0.62],
+   "candela": 6,
+   "radius": 320
+  },
+  {
+   "name": "window right",
+   "at": [-75, -310, 230],
+   "color": [1, 0.8, 0.62],
+   "candela": 6,
+   "radius": 320
+  },
+  {
+   "name": "invisible range",
+   "at": [-940, 475, 287],
+   "color": [1, 0.8, 0.62],
+   "candela": 8,
+   "radius": 440
+  },
+  {
+   "name": "crinoline chandelier",
+   "at": [-550, 130, 490],
+   "color": [1, 0.62, 0.34],
+   "candela": 9,
+   "radius": 800
+  },
+  {
+   "name": "stage",
+   "at": [-95, -35, 275],
+   "color": [1, 0.8, 0.62],
+   "candela": 4.5,
+   "radius": 400
+  },
+  {
+   "name": "aisle 1",
+   "at": [-410, -75, 260],
+   "color": [1, 0.8, 0.62],
+   "candela": 4,
+   "radius": 420
+  },
+  {
+   "name": "aisle 1",
+   "at": [-690, -75, 260],
+   "color": [1, 0.8, 0.62],
+   "candela": 4,
+   "radius": 420
+  },
+  {
+   "name": "aisle 2",
+   "at": [-410, 203, 275],
+   "color": [1, 0.8, 0.62],
+   "candela": 4,
+   "radius": 420
+  },
+  {
+   "name": "aisle 2",
+   "at": [-690, 203, 275],
+   "color": [1, 0.8, 0.62],
+   "candela": 4,
+   "radius": 420
+  },
+  {
+   "name": "aisle 3",
+   "at": [-410, 472, 295],
+   "color": [1, 0.8, 0.62],
+   "candela": 4.4,
+   "radius": 420
+  },
+  {
+   "name": "aisle 3",
+   "at": [-690, 472, 295],
+   "color": [1, 0.8, 0.62],
+   "candela": 4.4,
+   "radius": 420
+  },
+  {
+   "name": "roof",
+   "at": [-560, 30, 860],
+   "color": [1, 0.16, 0.42],
+   "candela": 9,
+   "radius": 900
+  },
+  {
+   "name": "counter lamp",
+   "at": [-670, -275, 256],
+   "color": [1, 0.16, 0.42],
+   "candela": 3.2,
+   "radius": 450
+  },
+  {
+   "name": "counter lamp",
+   "at": [-485, -275, 256],
+   "color": [1, 0.16, 0.42],
+   "candela": 3.2,
+   "radius": 450
+  },
+  {
+   "name": "Dum Dum",
+   "at": [-530, -200, 275],
+   "color": [1, 0.8, 0.62],
+   "candela": 3,
+   "radius": 380
+  },
+  {
+   "name": "table lamp",
+   "at": [-80, -520, 144],
+   "color": [1, 0.62, 0.34],
+   "candela": 3.4,
+   "radius": 500
+  },
+  {
+   "name": "nook ceiling",
+   "at": [-220, -375, 271],
+   "color": [1, 0.16, 0.42],
+   "candela": 4,
+   "radius": 500
+  },
+  {
+   "name": "on Dum Dum",
+   "at": [-475, -175, 255],
+   "color": [1, 0.8, 0.62],
+   "candela": 5.2,
+   "radius": 360
+  },
+  {
+   "name": "right cheek",
+   "at": [-1195, -132, 222],
+   "color": [0.5, 0.2, 1],
+   "candela": 4.4,
+   "radius": 300
+  },
+  {
+   "name": "left cheek",
+   "at": [-1195, 194, 222],
+   "color": [1, 0.16, 0.42],
+   "candela": 2.6,
+   "radius": 300
+  },
+  {
+   "name": "passage",
+   "at": [-1040, 30, 290],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.6,
+   "radius": 500
+  },
+  {
+   "name": "back door lamp",
+   "at": [-1020, -340, 276],
+   "color": [1, 0.16, 0.42],
+   "candela": 2.8,
+   "radius": 450
+  },
+  {
+   "name": "sewing machine",
+   "at": [-910, 120, 575],
+   "color": [1, 0.62, 0.34],
+   "candela": 5,
+   "radius": 450
+  },
+  {
+   "name": "cloth bolts",
+   "at": [-950, -170, 605],
+   "color": [1, 0.8, 0.62],
+   "candela": 4,
+   "radius": 400
+  },
+  {
+   "name": "cutting table lamp",
+   "at": [-990, 450, 534],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.8,
+   "radius": 500
+  },
+  {
+   "name": "loft front",
+   "at": [-220, -290, 605],
+   "color": [1, 0.16, 0.42],
+   "candela": 3.8,
+   "radius": 450
+  },
+  {
+   "name": "moonlight",
+   "at": [-210, -485, 717],
+   "color": [0.62, 0.72, 1],
+   "candela": 4.6,
+   "radius": 460
+  },
+  {
+   "name": "candle ring",
+   "at": [-237, -498, 417],
+   "color": [1, 0.62, 0.34],
+   "candela": 3,
+   "radius": 320
+  },
+  {
+   "name": "garter",
+   "at": [155, -400, 1120],
+   "color": [1, 0.16, 0.42],
+   "candela": 9,
+   "radius": 650
+  },
+  {
+   "name": "sign",
+   "at": [175, 70, 495],
+   "color": [1, 0.16, 0.42],
+   "candela": 7,
+   "radius": 700
+  },
+  {
+   "name": "door lantern",
+   "at": [26, -172, 192],
+   "color": [1, 0.16, 0.42],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "door lantern",
+   "at": [26, 176, 192],
+   "color": [1, 0.16, 0.42],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "post lantern",
+   "at": [255, 770, 355],
+   "color": [1, 0.16, 0.42],
+   "candela": 3.2,
+   "radius": 500
+  },
+  {
+   "name": "line lamps",
+   "at": [193, 100, 326],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.2,
+   "radius": 400
+  },
+  {
+   "name": "side lantern",
+   "at": [-600, 686, 201],
+   "color": [1, 0.5, 0.15],
+   "candela": 8,
+   "radius": 600
+  },
+  {
+   "name": "side lantern",
+   "at": [-372, -626, 241],
+   "color": [1, 0.5, 0.15],
+   "candela": 7,
+   "radius": 600
+  },
+  {
+   "name": "leg light",
+   "at": [-270, 830, 300],
+   "color": [1, 0.38, 0.45],
+   "candela": 9,
+   "radius": 500
+  },
+  {
+   "name": "corset light",
+   "at": [-655, -810, 330],
+   "color": [1, 0.38, 0.45],
+   "candela": 11,
+   "radius": 540
+  },
+  {
+   "name": "best side",
+   "at": [-1500, 30, 300],
+   "color": [1, 0.16, 0.42],
+   "candela": 5,
+   "radius": 600
+  },
+  {
+   "name": "back door lantern",
+   "at": [-1186, -375, 196],
+   "color": [1, 0.5, 0.15],
+   "candela": 5,
+   "radius": 600
+  }
+ ],
+ "credits": ["Design, model and code made for Spectralvania. Characters and artwork belong to Spectralvania.", "Craft studied from davethegun's buildings. No geometry, code or drawings of theirs are used.", "Rock Face texture by Greg Zaal and Dario Barresi, Rough Wood texture by Rob Tuytel, Poly Haven, CC0.", "Moss texture from the Spectralvania town textures. Lace, net, sequins and printed signs are drawn by the code.", "Fonts: Oleo Script Swash Caps, Chicle and Emilys Candy, SIL Open Font License 1.1.", "Browser page: three.js and three-mesh-bvh, MIT."]
+}
